@@ -4,10 +4,10 @@
 
 module.exports = {
   id: "huellitas",
-  nombre: "Huellitas",
-  eslogan: "Encuentra a tu nuevo mejor amigo",
-  icono: "🐾",
-  color: "#ea580c",
+  nombre: "HuellitasSA",
+  eslogan: "Los amigos no se compran, se conocen, ADOPTA",
+  icono: "U+1F436",
+  color: "#ea586c",
   tabla: "mascotas",
   titulo: "Publicar una mascota",
   tituloLista: "Esperando hogar",
