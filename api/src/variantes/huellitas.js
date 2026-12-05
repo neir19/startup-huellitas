@@ -6,7 +6,7 @@ module.exports = {
   id: "huellitas",
   nombre: "HuellitasSA",
   eslogan: "Los amigos no se compran, se conocen, ADOPTA",
-  icono: "https://cdn-icons-png.flaticon.com/512/616/616408.png",
+  icono: "🐕",
   color: "#e90120",
   tabla: "mascotas",
   titulo: "Publicar una mascota",
