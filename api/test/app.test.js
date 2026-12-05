@@ -47,7 +47,7 @@ test("/salud responde ok y ve la base de datos", async () => {
 
 test("/api/meta entrega los campos pero no el nombre de la tabla", async () => {
   const meta = await (await pedir("/api/meta")).json();
-  assert.strictEqual(meta.nombre, "Huellitas");
+  assert.strictEqual(meta.nombre, "HuellitasSA");
   assert.ok(meta.campos.length > 0);
   assert.strictEqual(meta.tabla, undefined);
 });
